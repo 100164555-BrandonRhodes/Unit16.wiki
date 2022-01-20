@@ -1,4 +1,4 @@
-#Brandon Rhodes ID: 100164555
+# Brandon Rhodes ID: 100164555
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: BTEC Extended Diploma in Computer Science
 After passing this course, I would like to move on to studying Computer Science further at university.
