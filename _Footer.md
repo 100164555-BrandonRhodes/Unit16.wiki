@@ -1,1 +1,1 @@
-| Burnley College || Brandon Rhodes || BTEC Extended Diploma in Computing ||
+| Burnley College | Brandon Rhodes | BTEC Extended Diploma in Computing |
